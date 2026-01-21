@@ -1,0 +1,32 @@
+.catalog {
+  display: flex;
+
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.catalog__product {
+  border: 1px solid blue;
+  padding: 20px;
+  margin: 10px;
+  width: 300px;
+}
+
+.catalog__product-image {
+  width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+.catalog__product-name {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.catalog__product-description {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.catalog__product-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: green;
+}
